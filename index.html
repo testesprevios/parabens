@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Aniversário, Lais 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Petals falling -->
+  <div class="petals-container" id="petals"></div>
+
+  <!-- Particles -->
+  <div class="particles" id="particles"></div>
+
+  <main class="scene">
+    <div class="card-wrapper">
+      <div class="card" id="card">
+
+        <!-- ══════════════════════════════
+             FRENTE DO CARTÃO
+             Só o anel floral + botão
+        ══════════════════════════════ -->
+        <div class="card-face card-front">
+          <div class="front-deco top-left"></div>
+          <div class="front-deco top-right"></div>
+          <div class="front-deco bottom-left"></div>
+          <div class="front-deco bottom-right"></div>
+
+          <div class="front-content">
+            <!-- Anel de flores girando -->
+            <div class="floral-ring">
+              <svg viewBox="0 0 200 200" class="ring-svg" xmlns="http://www.w3.org/2000/svg">
+                <g class="ring-flowers">
+                  <circle cx="100" cy="18"  r="6" fill="#f4a7b9" opacity="0.9"/>
+                  <circle cx="100" cy="12"  r="4" fill="#fff0f5"/>
+                  <circle cx="134" cy="27"  r="5" fill="#e8819e" opacity="0.8"/>
+                  <circle cx="158" cy="50"  r="7" fill="#f9c6d3" opacity="0.9"/>
+                  <circle cx="170" cy="80"  r="5" fill="#f4a7b9"/>
+                  <circle cx="175" cy="110" r="6" fill="#e8819e" opacity="0.8"/>
+                  <circle cx="165" cy="140" r="5" fill="#f9c6d3"/>
+                  <circle cx="145" cy="165" r="7" fill="#f4a7b9" opacity="0.9"/>
+                  <circle cx="118" cy="180" r="5" fill="#e8819e"/>
+                  <circle cx="82"  cy="180" r="6" fill="#f9c6d3" opacity="0.9"/>
+                  <circle cx="55"  cy="165" r="5" fill="#f4a7b9"/>
+                  <circle cx="35"  cy="145" r="7" fill="#e8819e" opacity="0.8"/>
+                  <circle cx="22"  cy="118" r="5" fill="#f9c6d3"/>
+                  <circle cx="18"  cy="88"  r="6" fill="#f4a7b9" opacity="0.9"/>
+                  <circle cx="26"  cy="58"  r="5" fill="#e8819e"/>
+                  <circle cx="44"  cy="35"  r="7" fill="#f9c6d3" opacity="0.9"/>
+                  <circle cx="68"  cy="20"  r="5" fill="#f4a7b9"/>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Emoji central -->
+            <div class="front-emoji">🎁</div>
+            <p class="tap-hint">    </p>
+          </div>
+
+          <button class="open-btn" onclick="openCard()">Abrir presente 🎁</button>
+        </div>
+
+        <!-- ══════════════════════════════
+             INTERIOR DO CARTÃO
+             O flip é corrigido com rotateY(180deg)
+             aplicado no próprio .card-inside
+        ══════════════════════════════ -->
+        <div class="card-face card-inside">
+          <!-- Lado esquerdo: flores decorativas -->
+          <div class="inside-left">
+            <div class="floral-art">
+              <div class="big-flower f1">🌸</div>
+              <div class="big-flower f2">🌷</div>
+              <div class="big-flower f3">🌼</div>
+              <div class="big-flower f4">💐</div>
+              <div class="big-flower f5">🌹</div>
+            </div>
+          </div>
+
+          <!-- Lado direito: mensagem com scroll -->
+          <div class="inside-right">
+            <div class="message-area">
+              <p class="greeting">Feliz Aniversário,</p>
+              <h2 class="inside-name">Lais!</h2>
+
+              <div class="message-text">
+                <p>
+                  Feliz aniversáriooooooooooo! 🎉
+                  Hoje é o seu dia, e eu não poderia deixar de fazer algo para te desejar o melhor
+                  que a vida tem a oferecer. Mas, além dos parabéns clichês, hoje eu queria usar
+                  esse espaço para te dizer algumas coisas que considero importantes.
+                </p>
+                <p>
+                  Nós duas sabemos que a nossa trajetória não é perfeita. Sei que a distância física
+                  já é um desafio por si só, e reconheço que as minhas falhas (especialmente a minha
+                  mania de me afastar com frequência) tornam as coisas mais difíceis. Sei também que
+                  já te magoei em alguns momentos, e acredite que o peso disso não me passa
+                  despercebido. Só posso te prometer que nunca tive intenção de te machucar.
+                </p>
+                <p>
+                  E é exatamente por isso que a sua presença na minha vida é tão importante.
+                  Mesmo com os meus sumiços e erros, você escolheu manter essa conexão que temos.
+                  A sua capacidade de relevar, de compreender e de permanecer é algo raro.
+                </p>
+                <p>
+                  Eu nunca vou esquecer tudo o que você já fez por mim e, principalmente, tudo o
+                  que fez pela minha família. Tudo que faz pelos animais que precisam, esse tipo
+                  de generosidade é rara e você precisa saber o quão precioso é o seu coração.
+                  Te agradeço profundamente por ser quem é.
+                </p>
+                <p>
+                  Desejo que o seu novo ciclo traga muita saúde, conquistas, paz e toda a felicidade
+                  que você merece. Estou longe fisicamente e às vezes meio offline da vida (kkk),
+                  mas saiba que o meu respeito, meu carinho e a minha gratidão por você são permanentes.
+                </p>
+
+                <p class="closing">
+                  Com todo o carinho do mundo,<br/>
+                  <em>pra você que é especial demais 💕</em>
+                </p>
+
+                <p class="ps">
+                  PS: Quando eu terminar de escrever minha história sáfica, você vai ser a primeira a ler. 📖✨
+                </p>
+              </div>
+
+              <div class="confetti-burst" id="burst"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
